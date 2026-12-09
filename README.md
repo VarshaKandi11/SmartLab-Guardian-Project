@@ -217,11 +217,10 @@ All tests were done on the Vector ARM7 development board.
 SMARTLAB_GUARDIAN/
 │
 ├── README.md
-├── Source_Code/
-├── Circuit_Diagrams/
-├── Project_Images/
-├── Simulation/
-└── Testing_Results/
+├── Source Code/
+├── Circuit Diagrams/
+├── Outputs/
+
 ```
 
 ## 14. Project Demonstration
